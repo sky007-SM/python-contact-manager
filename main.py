@@ -1,6 +1,6 @@
 # Python Contact Manager
 
-#
+
 from datetime import datetime  # Imported datetime to get date of entry
 from typing import (
     Iterator,
